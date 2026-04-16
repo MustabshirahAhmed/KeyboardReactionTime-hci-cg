@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Reaction Time Test</title>
+<link rel="stylesheet" href="reaction.css">
+</head>
+<body>
+
+<h1>Reaction Time Test</h1>
+
+<div id="stimulus">Press Start</div>
+<br>
+<label>
+    Trials:
+    <input id="trialCount" type="number" min="1" value="10" style="width: 60px;">
+</label>
+<button id="startBtn" onclick="startTest()">Start</button>
+
+<p id="feedback"></p>
+<p id="stats"></p>
+
+<script src="reaction.js"></script>
+</body>
+</html>

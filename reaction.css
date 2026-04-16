@@ -1,0 +1,15 @@
+body {
+    text-align: center;
+    font-family: Arial;
+    background: #0b1e2d;
+    color: white;
+}
+
+#stimulus {
+    font-size: 60px;
+    margin: 30px;
+    padding: 20px;
+    border: 2px solid white;
+    display: inline-block;
+    width: 150px;
+}
